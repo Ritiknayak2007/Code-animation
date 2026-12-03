@@ -1,9 +1,9 @@
 ---
 name: code-animation
-description: Make a professionally edited MP4 from a topic, script, voiceover, your own footage or a reference video — cinematic 3D built in code, holographic HUD explainers, real stock footage, music and sound effects from free libraries, talking-head edits with captions, web-style motion graphics and beat-synced cuts. Style presets with @name (@holographic, @cinematic, @talkinghead, @motion, @promo, @explainer). Use when the user types /code-animation or asks for a code-made video, promo, reel, explainer or edit. Asks only one question: aspect ratio.
+description: Make a professionally edited MP4 from a topic, script, voiceover, your own footage or a reference video — cinematic 3D built in code, photoreal Blender hero shots (microscopic biology, real fluid and cloth physics, scanned humans, product heroes), holographic HUD explainers, real stock footage, music and sound effects from free libraries, talking-head edits with captions, web-style motion graphics and beat-synced cuts. Style presets with @name (@holographic, @cinematic, @blender, @talkinghead, @motion, @promo, @explainer). Use when the user types /code-animation or asks for a code-made video, promo, reel, explainer or edit. Asks only one question: aspect ratio.
 ---
 
-# /code-animation 1.2 (licensed)
+# /code-animation 1.3 (licensed)
 
 LICENSE_KEY: PASTE-YOUR-KEY-HERE
 
@@ -13,7 +13,7 @@ The user gives a license key bought from the seller. Replace `PASTE-YOUR-KEY-HER
 If no key was given, ask for it once. Without a key the skill can't unlock its files.
 
 ## Presets
-The user can add a style preset after the skill name, e.g. `/code-animation @holographic a 45-second explainer about my booking app`. Presets: `@holographic`, `@cinematic`, `@talkinghead`, `@motion`, `@promo`, `@explainer` (two can be combined). Keep any `@words` from the user's message and pass them to step 3; the unlocked `presets/` folder explains each one.
+The user can add a style preset after the skill name, e.g. `/code-animation @holographic a 45-second explainer about my booking app`. Presets: `@holographic`, `@cinematic`, `@blender`, `@talkinghead`, `@motion`, `@promo`, `@explainer` (two can be combined). Keep any `@words` from the user's message and pass them to step 3; the unlocked `presets/` folder explains each one.
 
 ## Every time the skill runs
 1. Get the engine. It is downloaded fresh each run, so the user always has the latest version:
