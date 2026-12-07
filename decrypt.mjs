@@ -21,5 +21,5 @@ unpack(path.join(here, 'parts'), /^bundle\.\d+\.b64$/);
 // updates published as patches (patches/pN.MM.b64) are applied in order on top of the base bundle
 const pdir = path.join(here, 'patches');
 if (fs.existsSync(pdir)) { const ns = [...new Set(fs.readdirSync(pdir).map(f => (f.match(/^p(\d+)\.\d+\.b64$/) || [])[1]).filter(Boolean))].map(Number).sort((a, b) => a - b);
-  for (const n of ns) unpack(pdir, new RegExp(`^p${n}\\.\\d+\\.b64$`)); }
+  for (const n of ns) { try { unpack(pdir, new RegExp(`^p${n}\\.\\d+\\.b64$`)); } catch (e) { console.error(`update p${n} could not be applied (${e.message}); continuing with the previous version`); } } }
 console.log(`Unlocked code-animation ${keys.version} -> ${out}`);

@@ -1,14 +1,15 @@
-# code-animation 1.4 (Claude skill)
+# code-animation 1.5 (Claude skill)
 
 A whole video studio in one Claude skill. Give Claude a topic, a script, a voiceover, your own footage or a reference video — it asks one question (aspect ratio) and returns a finished, professionally edited MP4.
 
-- **Style presets** — add one after the skill name: `@premium` (luxury commercial 3D), `@holographic` (sci-fi HUD explainers), `@cinematic`, `@blender` (photoreal Blender hero shots), `@talkinghead`, `@motion`, `@promo`, `@explainer`
+- **Style presets** — add one after the skill name: `@premium` (luxury commercial 3D), `@board` (narrated board films synced to your voiceover), `@holographic` (sci-fi HUD explainers), `@cinematic`, `@blender` (photoreal Blender hero shots), `@talkinghead`, `@motion`, `@promo`, `@explainer`
 - Cinematic 3D worlds made in code (oceans, deserts, cities, people, animals, vehicles, weather)
 - Real stock footage, music and sound effects from free libraries, safety-checked, with an automatic credits list
 - Talking-head edits: jump cuts, word-by-word captions, punch-ins, lower thirds, b-roll
 - Match a reference video's pacing, camera moves and colour
 - Web-style motion graphics, glass UI, before/after grades, beat-synced cuts, auto audio mix
 - **New in 1.3 — studio stack:** Blender Cycles hero shots (viruses, neurons, scanned human close-ups, Mantaflow water, product vials, planets, creatures in fog), Remotion transparent overlays, Manim timelines, Three.js/GSAP particle scenes, Kokoro narration in many languages including Hindi, key-free media from Mixkit, Poly Haven and CC0 sound libraries, and a layered pro mix
+- **New in 1.5 — `@board`:** narrated documentary-style board films: one continuous camera over a board of your photos, footage or 3D renders, a spotlight on each line's hero, labels and counters that land on the spoken word, red string, word-by-word captions and four looks (night, wall, paper, studio). Attach your own voiceover and the whole film is cut to it; no voiceover → an open-source narrator reads your script
 - **New in 1.4 — `@premium`:** luxury commercial 3D path-traced in Blender Cycles — glass & liquid perfume turntables with light sweeps, chrome and gold, jelly type for any word, strand fur with wind simulation, golden-hour rooms with god-rays, clay/wire render breakdowns — plus 30 copy-paste prompts
 
 **This repo is locked.** The engine is encrypted and needs a personal license key.
