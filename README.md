@@ -1,14 +1,15 @@
-# code-animation 1.5 (Claude skill)
+# code-animation 1.6 (Claude skill)
 
 A whole video studio in one Claude skill. Give Claude a topic, a script, a voiceover, your own footage or a reference video — it asks one question (aspect ratio) and returns a finished, professionally edited MP4.
 
-- **Style presets** — add one after the skill name: `@premium` (luxury commercial 3D), `@board` (narrated board films synced to your voiceover), `@holographic` (sci-fi HUD explainers), `@cinematic`, `@blender` (photoreal Blender hero shots), `@talkinghead`, `@motion`, `@promo`, `@explainer`
+- **Style presets** — add one after the skill name, or just describe the edit and the right one is picked: `@hyperreal` (game-cinematic realism: real-structured cars, people, cities, landmarks), `@premium` (luxury commercial 3D), `@board` (narrated board films synced to your voiceover), `@holographic` (sci-fi HUD explainers), `@cinematic`, `@blender` (photoreal Blender hero shots), `@talkinghead`, `@motion`, `@promo`, `@explainer`
 - Cinematic 3D worlds made in code (oceans, deserts, cities, people, animals, vehicles, weather)
 - Real stock footage, music and sound effects from free libraries, safety-checked, with an automatic credits list
 - Talking-head edits: jump cuts, word-by-word captions, punch-ins, lower thirds, b-roll
 - Match a reference video's pacing, camera moves and colour
 - Web-style motion graphics, glass UI, before/after grades, beat-synced cuts, auto audio mix
 - **New in 1.3 — studio stack:** Blender Cycles hero shots (viruses, neurons, scanned human close-ups, Mantaflow water, product vials, planets, creatures in fog), Remotion transparent overlays, Manim timelines, Three.js/GSAP particle scenes, Kokoro narration in many languages including Hindi, key-free media from Mixkit, Poly Haven and CC0 sound libraries, and a layered pro mix
+- **New in 1.6 — `@hyperreal`:** game-cinematic realism in Blender Cycles: cars with real bodies, wheel arches, rims, glass and lights; rigged humans with faces, hands and hair walking at real speed; rainy neon cities, mountain roads, landmarks, animals; cinematic or studio light, haze, fog glow, depth of field and motion blur. Use AI-generated 3D models (credits, only with your OK) or free code-built models, or render both for a side-by-side comparison. Presets are now organised as a router: every preset opens with the same at-a-glance card (use when, inputs, engine, ratio, render time, credits)
 - **New in 1.5 — `@board`:** narrated documentary-style board films: one continuous camera over a board of your photos, footage or 3D renders, a spotlight on each line's hero, labels and counters that land on the spoken word, red string, word-by-word captions and four looks (night, wall, paper, studio). Attach your own voiceover and the whole film is cut to it; no voiceover → an open-source narrator reads your script
 - **New in 1.4 — `@premium`:** luxury commercial 3D path-traced in Blender Cycles — glass & liquid perfume turntables with light sweeps, chrome and gold, jelly type for any word, strand fur with wind simulation, golden-hour rooms with god-rays, clay/wire render breakdowns — plus 30 copy-paste prompts
 
@@ -26,4 +27,4 @@ Tap **Save** on the card that appears, then type `/code-animation` whenever you 
 Updates install automatically: every run downloads the newest version.
 
 ## Requirements
-Claude app (Pro and above) with code execution on, or Claude Code. Turn on network access (Settings → Capabilities) so the skill can fetch stock media; without it, everything is built in code. Rendering runs in software: a 60-second film takes roughly 15–75 minutes. `@blender` and `@premium` hero shots render in Blender Cycles and add about 2–3 hours on a CPU-only machine (much faster on a computer with an NVIDIA GPU).
+Claude app (Pro and above) with code execution on, or Claude Code. Turn on network access (Settings → Capabilities) so the skill can fetch stock media; without it, everything is built in code. Rendering runs in software: a 60-second film takes roughly 15–75 minutes. `@blender`, `@premium` and `@hyperreal` shots render in Blender Cycles and add about 2–3 hours on a CPU-only machine (much faster on a computer with an NVIDIA GPU).
