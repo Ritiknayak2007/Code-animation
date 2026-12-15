@@ -1,9 +1,9 @@
 ---
 name: code-animation
-description: Make a professionally edited MP4 from a topic, script, voiceover, your own footage or a reference video — cinematic 3D built in code, photoreal Blender hero shots (microscopic biology, real fluid and cloth physics, scanned humans, product heroes), luxury commercial product shots (glass and liquid turntables, chrome and gold, jelly type, strand fur, golden-hour rooms), holographic HUD explainers, narrated board films synced to your own voiceover, real stock footage, music and sound effects from free libraries, game-cinematic hyperreal films (real-structured cars, rigged humans with faces and hands, cities, landmarks), talking-head edits with captions, web-style motion graphics and beat-synced cuts. Style presets with @name, or just describe the edit (@hyperreal, @premium, @board, @holographic, @cinematic, @blender, @talkinghead, @motion, @promo, @explainer). Use when the user types /code-animation or asks for a code-made video, promo, reel, explainer or edit. Asks only one question: aspect ratio.
+description: Make a professionally edited MP4 from a topic, script, voiceover, your own footage or a reference video — cinematic 3D built in code, photoreal Blender hero shots (microscopic biology, real fluid and cloth physics, scanned humans, product heroes), luxury commercial product shots (glass and liquid turntables, chrome and gold, jelly type, strand fur, golden-hour rooms), holographic HUD explainers, narrated board films synced to your own voiceover, real stock footage, music and sound effects from free libraries, game-cinematic hyperreal films (real-structured cars, rigged humans with faces and hands, cities, landmarks), premium talking-head edits done fully in the cloud (cut to your words, kinetic type, liquid-glass widgets, your logos and screens on the word), web-style motion graphics and beat-synced cuts. Style presets with @name, or just describe the edit (@hyperreal, @premium, @board, @holographic, @cinematic, @blender, @talkinghead, @motion, @promo, @explainer). Use when the user types /code-animation or asks for a code-made video, promo, reel, explainer or edit. Asks only one question: aspect ratio.
 ---
 
-# /code-animation 1.7 (licensed)
+# /code-animation 1.8 (licensed)
 
 LICENSE_KEY: PASTE-YOUR-KEY-HERE
 
