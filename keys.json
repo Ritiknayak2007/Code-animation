@@ -6,6 +6,12 @@
    "iv": "fa463ded1183b5238986180f",
    "wrapped": "fde8a4a66de14e5cc744b22fcb7a1fcc9e61775882cccd1570f1117f6ac84be6",
    "tag": "297c3b8b7fe1b9a9b174edd433665286"
+  },
+  "9c7bee9eb6bbf882b0dc3babfbd9a65f3a065df581d68c98f3d98992d1acda53": {
+   "salt": "abed6af50ccde29f5213100ff4b3b997",
+   "iv": "4b8f5a8398cf0eae74f59d07",
+   "wrapped": "9080e26a0a78191eaf6dadf9da501fbe469f7e7ef330a5c3daf0d001292dae44",
+   "tag": "a7abffab191d69e67cdd985e1a62d509"
   }
  },
  "version": "2.0.0",
