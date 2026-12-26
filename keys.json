@@ -12,6 +12,12 @@
    "iv": "4b8f5a8398cf0eae74f59d07",
    "wrapped": "9080e26a0a78191eaf6dadf9da501fbe469f7e7ef330a5c3daf0d001292dae44",
    "tag": "a7abffab191d69e67cdd985e1a62d509"
+  },
+  "6006133a1a9e2446d8bd98919f90c523c46d28972c478dff7b51d85000e85e43": {
+   "salt": "9c6b3c7ba15c71ff27ee41981bc396c0",
+   "iv": "f4a8964c1004e31f3bd2a97f",
+   "wrapped": "c3d8fae6dbd05d7339bb604d9f3234991282bd81de5c1073fd1d2c52a6fd21b8",
+   "tag": "3369d1b23867db711b11c183c75007ca"
   }
  },
  "version": "2.0.0",
