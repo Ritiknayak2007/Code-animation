@@ -18,6 +18,12 @@
    "iv": "f4a8964c1004e31f3bd2a97f",
    "wrapped": "c3d8fae6dbd05d7339bb604d9f3234991282bd81de5c1073fd1d2c52a6fd21b8",
    "tag": "3369d1b23867db711b11c183c75007ca"
+  },
+  "556a87336c8828120dacb0a8476c4440d5f3a747a84f9502a464fd240aff68b5": {
+   "salt": "2a6ee59770bbf6a4ce6be570b9f75175",
+   "iv": "90d193cab7e5797d94b0fae0",
+   "wrapped": "1f1caa5c5f8309f2ee586912ac0794a88accd22e7918dcbb100c59edbc8ef1ff",
+   "tag": "2131ed9b1875db042495f9c52290bd6c"
   }
  },
  "version": "2.0.0",
